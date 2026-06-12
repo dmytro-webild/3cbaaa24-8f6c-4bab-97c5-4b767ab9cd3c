@@ -197,6 +197,7 @@ export default function LandingPage() {
       description="Find quick answers to common questions about StudyGenius AI. If you can't find what you're looking for, feel free to contact our support."
       tag="Need Help?"
       faqsAnimation="blur-reveal"
+      ariaLabel="Frequently Asked Questions section"
     />
   </div>
 
@@ -252,6 +253,7 @@ export default function LandingPage() {
         {
           text: "Contact Sales",          href: "#"},
       ]}
+      ariaLabel="Contact Us and Get Started section"
     />
   </div>
 
